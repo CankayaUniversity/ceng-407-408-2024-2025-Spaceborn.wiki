@@ -32,44 +32,56 @@ The core elements of strategy games are as follows:
 
 ## Existing/Similar Solutions
 1.Subnautica
+
    Solution Description:
      "Subnautica" is a sci-fi survival and exploration game where players find themselves stranded on an oceanic alien planet. The game focuses on 
    survival elements such as managing food, water, and oxygen while exploring the deep sea, gathering resources, crafting equipment, and uncovering the 
    planet's mysteries.
+
    Shortcomings:
      "Subnautica" is based on an open-world ocean planet environment, lacking the confined space and colony protection dynamics of a spaceship. In 
    contrast, "Spaceborn" offers a colony-building experience in a limited space, emphasizing resource management within the constraints of a spaceship, 
    as well as defense against mutant threats.
 	
 2.Dead Space
+
    Solution Description:
      "Dead Space" is a sci-fi horror game where players navigate a spaceship overrun by hostile alien-like creatures. It emphasizes a story-driven 
    survival horror experience, with players managing limited resources and battling mutants to survive in a dark, atmospheric environment.
+
    Shortcomings:
      While "Dead Space" delivers a compelling horror experience, it lacks colony-building, resource management, and open-ended exploration elements. 
    "Spaceborn" differentiates itself by integrating survival, resource management, and a colony-defense strategy into a narrative-driven gameplay, 
    combining elements of survival horror with sci-fi colony management.
+
 3.Frostpunk
+
    Solution Description:
      "Frostpunk" is a survival and colony simulation game where players manage resources and citizens' needs to survive in a post-apocalyptic frozen 
    wasteland. The game requires strategic decision-making to keep a growing city alive in the face of environmental threats and resource scarcity.
+
    Shortcomings:
      "Frostpunk" is focused on city-building in a harsh environment on Earth and lacks the unique atmosphere of a space-based setting. "Spaceborn" takes 
    the colony management concept into space, presenting unique challenges within a spaceship environment and combining it with exploration of space 
    objects and defensive mechanics against mutant threats.
+
 4.Alien: Isolation
+
    Solution Description:
      "Alien: Isolation" is a sci-fi survival horror game where players must avoid a terrifying alien while managing resources and navigating a hostile 
    spaceship. It combines stealth and horror elements in a highly atmospheric environment.
+
    Shortcomings:
      "Alien: Isolation" is heavily focused on horror and stealth but lacks colony management, resource-building, and defense setup mechanics. In 
    "Spaceborn," players not only defend against threats but also manage resources, set up defenses, and construct systems essential for the survival of a 
     colony, blending survival horror with strategic elements.
 
 5.RimWorld
+
    Solution Description:
      "RimWorld" is a sci-fi colony simulator where players manage colonists, resources, and defenses while responding to randomly generated events on an 
    alien planet. It focuses on colony management, resource allocation, and responding to environmental threats.
+
    Shortcomings:
      Although "RimWorld" provides a colony management experience, it is planet-based rather than confined to a spaceship environment. "Spaceborn" offers 
    the added challenge of limited space within a ship, as well as the threat of mutated entities, creating a more intense and strategic survival 
