@@ -307,6 +307,7 @@ Initial Step by Step Description:
 
 
 ![image](https://github.com/user-attachments/assets/ea17f3d0-2d10-4012-b4c9-5daf4ccf35c0)
+
 Figure 1: Main Menu Use Case [1]
 
 
@@ -332,5 +333,153 @@ Mini-Games: During key events, such as system repairs or mutant attacks, players
 •	Completing an exploration mini-game unlocks bonus resources or rare upgrades.
 
 ![image](https://github.com/user-attachments/assets/fd8002c9-a46c-44bb-a8e3-6a454a5a2bcb)
+
 Figure 2: Gameplay Use Case [1]
 
+3.2.6	In-Game Settings Menu Use Case
+3.2.6.1	Brief Description
+The use case diagram describes a settings menu where player can adjust Music Volume, Resolution, and Display Mode. They also have options to Cancel changes, Save modifications, or Quit the Game, providing a straightforward and user-friendly interface for customizing their preferences within the system.
+
+3.2.6.2	Initial Step-by-Step Description
+Music Volume: Player can adjust the background music volume to their preference.
+Resolution Button: Player can modify the game’s resolution to fit their PC’s display capabilities.
+Display Mode: Player can toggle between fullscreen and windowed modes for the game.
+Cancel Button: This option allows players to discard any changes made during the session.
+Save Button: This option saves all adjustments made to the settings.
+Quit Game: Selecting this button takes the player back to the main menu, ending the current session. 
+
+![image](https://github.com/user-attachments/assets/cde49bbf-af1f-4240-856f-bb7c9482e104)
+
+Figure 3: In-Game Settings Menu Use Case [1]
+
+3.3	Error Handling
+The system must handle errors gracefully, ensuring that any issues do not disrupt the player’s experience.
+
+•	The system shall display a meaningful error message if the save file is corrupted or if there is a failure in saving or loading game data.
+•	The system shall provide recovery options, such as retrying or returning to the main menu in case of save/load failure.
+•	The system shall ensure that AI behavior remains consistent and error-free even when unexpected player actions occur.
+3.4	Performance Requirements
+
+The Spaceborn game should meet the following performance criteria to ensure a smooth gameplay experience:
+
+The system shall load saved game data within 5 seconds.
+The system shall update AI behavior for all mutants/enemies in real-time with no noticeable lag or delay.
+The system shall handle up to 5 simultaneous AI agents (mutants) without affecting frame rates or gameplay performance.
+
+Smooth and latency-free simulation visuals are crucial for maintaining a high level of immersion, and achieving this depends on various aspects of the user's PC. The minimum requirements include:
+OS: Windows 7 or better
+Processor: Intel i5 3.1 Ghz Quad Core
+Memory: 2 GB RAM
+Graphics: Nvidia GTX 660 / Radeon HD 7800 or better
+Recommended Display Resolution: 1440x900
+
+3.5	Logical Database Requirements
+
+The Spaceborn game will include a database to store key information required for gameplay, focusing on saved game data and AI behavior. The following logical database requirements apply:
+
+Types of Information Used by Various Functions:
+•	Save Game Data: Player progress, inventory, completed mini-games, and unlocked resources.
+•	AI Behavior Data: Information on mutant/alien types, their locations, and behavior patterns.
+
+Frequency of Use:
+•	Save Game Data: Accessed during save/load operations to store and retrieve player progress.
+•	AI Behavior Data: Accessed during gameplay to update and retrieve enemy locations and behavior decisions.
+
+Accessing Capabilities:
+•	Read: Used to load saved game data and AI behavior states.
+•	Write: Used to update player progress,and modify AI behavior patterns as the game progresses.
+
+Data Entities:
+•	Player (ID, Name, Progress)
+•	Mutants/Enemies (ID, Type, Location, Behavior)
+
+Relationships:
+•	Player ↔ Save Game: A player’s progress is saved and loaded between sessions.
+•	Mutants ↔ AI Behavior: Mutants have specific behaviors stored in the database based on game progress.
+
+Integrity Constraints:
+•	Data Integrity: Save game data must be accurate and consistent between sessions.
+•	AI Behavior Integrity: Mutant/alien behavior data must align with game progression and previous interactions.
+
+Data Retention Requirements:
+•	Saved Games: Retained between sessions, with each saved game lasting at least one year from the last gameplay session.
+•	AI Behavior Data: Retained throughout the session and adjusted based on player actions.
+3.6	Design constraints
+
+The following design constraints will be imposed on the Spaceborn project based on external standards, hardware limitations, and gameplay requirements:
+
+•	Game Engine and Machine Learning Constraints:
+The choice of game engine (Unreal Engine or Unity) will dictate certain design decisions, including rendering techniques, AI behavior implementation, and memory management. The machine learning models used for AI (such as for mutant behavior) must be compatible with the selected game engine, which could restrict certain algorithms or performance features.
+
+•	Hardware Limitations:
+The game must be optimized to run efficiently on mid-range gaming PCs. This includes managing memory usage, optimizing frame rates, and ensuring smooth gameplay on typical consumer-grade hardware.
+The game must also be scalable for possible future console ports, which could introduce additional hardware constraints, such as optimizing for lower RAM and CPU capacities.
+
+3.6.1	Standards compliance
+
+While Spaceborn will not be subject to specific industry regulatory standards, the following general compliance and best practices will be followed:
+
+•	Data Integrity Standards:
+The game must follow basic data integrity standards to ensure that saved games and player progress are preserved between sessions. Backup mechanisms and error handling for corrupted save files will be implemented.
+
+•	Privacy Standards for Player Data:
+Any player data (e.g., saved games) will be stored and handled securely, following industry standards for privacy and data protection.
+
+•	Accessibility Standards:
+The game will incorporate accessibility features such as customizable key bindings, colorblind modes, and subtitle options to ensure it is accessible to a wide audience.
+
+•	Logging and Debugging Standards:
+During development, logging standards will be followed to track errors and gameplay issues, ensuring that bugs are logged and traced back for resolution. These logs will be stored securely and not include any personally identifiable information.
+
+3.7	Software System Attributes
+3.7.1	Reliability
+
+The reliability of the "Spaceborn" will be established through:
+
+•	Rigorous testing of mini-games (e.g., puzzles for oxygen generation, energy restoration) to ensure they function correctly under all scenarios.
+
+•	Stress testing the procedural map generation and alien behavior to guarantee stable performance across varying gameplay conditions.
+
+•	Fail-safe mechanisms for critical components, such as preserving embryonic status even during unexpected disruptions.
+
+•	Backup systems to restore the latest gameplay state in case of crashes.
+
+3.7.2	Availability
+
+This To ensure high availability for "Spaceborn":
+
+•	Checkpoint System: Autosave functionality will activate at key milestones, such as after solving a mini-game or escaping alien encounters.
+
+•	Recovery: If the game unexpectedly shuts down, the recovery system will reload the most recent checkpoint seamlessly.
+
+•	Restart Capability: Allow individual systems (e.g., machine learning-driven AI modules) to restart independently in case of failure, preventing complete game downtime.
+
+3.7.3	Security
+
+To ensure high availability for "Spaceborn":
+
+•	Checkpoint System: Autosave functionality will activate at key milestones, such as after solving a mini-game or escaping alien encounters.
+
+•	Recovery: If the game unexpectedly shuts down, the recovery system will reload the most recent checkpoint seamlessly.
+
+•	Restart Capability: Allow individual systems (e.g., machine learning-driven AI modules) to restart independently in case of failure, preventing complete game downtime.
+
+3.7.4	Maintainability
+
+Spaceborn will be designed for ease of maintenance through:
+
+•	Modular Architecture: Each system(mini games, procedural map generation, and AI behavior) will function as independent modules to simplify debugging and updates.
+
+•	Documentation: Comprehensive documentation for the C++, Python, and Unreal Engine components will ensure maintainability.
+
+•	Standardized Coding Practices: Adhere to best practices in both C++ and Python, utilizing design patterns and consistent naming conventions.
+
+•	Version Control: Use GitHub for source code versioning, enabling efficient rollback and collaborative development.
+
+3.7.5	Portability
+The portability of "Spaceborn" will ensure performance on a range of devices:
+•	Proven Tools: Utilize Unreal Engine and its cross-platform capabilities for seamless deployment on PC and future console support.
+
+•	Language Choices: Use C++ and Python for platform-independent development.
+
+•	Optimization: Prioritize optimization techniques, such as efficient asset loading and lightweight AI computations, to ensure smooth performance even on mid-range PCs.
