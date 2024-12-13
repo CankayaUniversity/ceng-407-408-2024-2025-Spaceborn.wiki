@@ -1,1 +1,0 @@
-[Spaceborn Web Page](https://03asaykili.wixsite.com/spaceborn-0)
