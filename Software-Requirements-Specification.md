@@ -1,45 +1,79 @@
 1	Introduction
+
 1.1	Purpose
+
 The purpose of this document is to provide a detailed overview of the "Spaceborn" project, including its objectives, requirements, technological specifications, risks, and an analysis of existing solutions. It is intended to guide the project development team and stakeholders in understanding and aligning on the goals and direction of the project.
 
 1.2	Scope 	
+
 1.2.1	Software Product Identification
+
 The software product to be developed is called "Spaceborn". It is a single-player survival and puzzle-based game designed to be played on PCs. The game integrates various systems, including resource management mini-games, AI-driven alien threats, and procedural map generation, to create a unique survival experience in a confined spaceship setting. 
 
 1.2.2	Software Product Capabilities
+
 What the software will do:
+
 •	Resource Management: Players will solve mini-games (e.g., puzzles for oxygen restoration, power rerouting) to maintain vital spaceship systems and ensure the survival of human embryos onboard.
+
 •	Alien Encounters: The game features multiple types of alien threats, including an intelligent machine-learning-driven enemy that adapts and attempts to track the player.
+
 •	Procedural Map Generation: Each gameplay session will have a uniquely generated spaceship layout to enhance replayability.
+
 •	Solo Experience: The game is designed for single-player use, optimized for smooth performance on mid-range systems.
+
 •	Immersive Storyline: Players uncover the backstory of the mutants, the spaceship's mission, and their ultimate objective while trying to survive until help arrives.
+
 What the software will not do:
+
 •	The game will not include multiplayer or online functionality.
+
 •	It will not feature external modifications or integrations beyond the core gameplay mechanics.
+
 1.2.3	Application and Benefits
+
 Application of the Software:
+
 "Spaceborn" immerses players in a high-stakes survival experience where they must rely on critical thinking, problem-solving, and strategic decision-making to manage resources and avoid alien threats.
+
 Relevant Benefits, Objectives, and Goals:
+
 •	Replayability: Procedural map generation and dynamic alien AI behaviors create a unique experience with every playthrough.
+
 •	Engaging Gameplay: Mini-games add depth to resource management, making routine survival tasks interactive and challenging.
+
 •	Cognitive Challenge: The machine-learning-powered enemy adds unpredictability, testing the player’s adaptability and decision-making under pressure.
+
 •	Optimization: Designed to deliver a smooth, visually stunning experience even on mid-range systems, increasing accessibility.
+
 •	Story-Driven Engagement: A compelling narrative keeps players motivated and emotionally invested in the survival of the characters and their mission.
 
 1.2.4	Consistency with Higher-Level Specifications
+
 •	The description aligns with the overarching system requirements, including the integration of mini-games for resource management, the use of Unreal Engine (C++) for development, and Python for machine learning implementation. These ensure the game meets its objectives of delivering an optimized, engaging, and replayable survival experience.
 
 •	Similar products such as "Frostpunk" and "Subnautica" serve as inspirations, demonstrating how resource management and survival can be intricately tied to player engagement. Additionally, games like "Alien: Isolation" showcase the tension and unpredictability of being hunted by adaptive AI, a feature reflected in the machine learning-driven alien encounters in "Spaceborn." Lastly, the procedural generation mechanics align with approaches used in games like "No Man's Sky", ensuring each session offers unique and fresh gameplay experiences.
+
 1.3	Glossary
+
 A table of definitions, terms, and abbreviations used in this document
+
 ![image](https://github.com/user-attachments/assets/3e4a479d-da94-4b6f-bf0c-9d8faf8174f9)
+
 1.4	Overview
+
 Spaceborn combines strategy, defense, and story-driven gameplay to provide players with a space survival experience. Unlike existing survival games, the game takes place within a confined ship environment and encourages exploration of new procedurally generated sections with space objects.
+
 1.5	Version History
+
 Provide a table of table of changes to this document
+
 ![image](https://github.com/user-attachments/assets/aa989db7-989e-44a7-b1ac-21eaf7e60320)
+
 2	Overall Description
+
 2.1	Product Perspective
+
 Spaceborn is an independent, self-contained software product designed as a single-player survival game. The product is not a component of a larger system and operates as a standalone application. However, it relies on integration between Unreal Engine, C++, and Python for core functionalities such as game mechanics, procedural map generation, and machine-learning-driven alien behaviors.
 
 The game operates under various constraints and interfaces to provide an optimized and seamless gaming experience. A block diagram is included to illustrate the major components of the system, their interconnections, and interfaces.
@@ -483,3 +517,9 @@ The portability of "Spaceborn" will ensure performance on a range of devices:
 •	Language Choices: Use C++ and Python for platform-independent development.
 
 •	Optimization: Prioritize optimization techniques, such as efficient asset loading and lightweight AI computations, to ensure smooth performance even on mid-range PCs.
+
+4	References
+
+The resources used to produce this document should be listed here and referenced in the relevant text of this document
+
+[1] Software Engineeering Department, "Graduation Projects," SENG, [Online]. Available: https://seng.cankaya.edu.tr/graduation-projects/. [Accessed 28 June 2024].
