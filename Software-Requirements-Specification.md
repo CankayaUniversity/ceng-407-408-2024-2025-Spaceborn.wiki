@@ -266,7 +266,9 @@ The following assumptions and dependencies are critical for the successful devel
 •	Console Porting: The assumption is that once the PC version is stable, the game will be ported to consoles. This process will depend on the compatibility of the chosen engine with console platforms and the necessary adjustments for control schemes, performance, and hardware limitations. If console porting proves too complex or incompatible, the scope may be adjusted to focus solely on PC platforms.
 
 •	User Base and Feedback: It is assumed that the target user base for Spaceborn will remain consistent with the current market research, with a preference for survival and strategy games. Any significant shift in player expectations or trends may require changes in gameplay mechanics or feature prioritization.
+
 2.6	Apportioning of Requirements
+
 The following features and functionalities are identified as enhancements that may be included in future versions of Spaceborn. These are not critical to the core gameplay and can be delayed for later updates:
 
 •	Advanced Machine Learning for Enemy AI: Expanding the machine learning-driven AI to incorporate collaborative strategies among enemies or adapt to multiple playstyles more dynamically.
@@ -274,6 +276,7 @@ The following features and functionalities are identified as enhancements that m
 •	Console Porting: Developing versions compatible with major gaming consoles, such as PlayStation, Xbox, and Nintendo Switch. This includes optimizing performance, adjusting controls, and ensuring compliance with platform-specific requirements.
 
 •	Game Engine Selection: The final decision between Unreal Engine and Unity will be delayed to a future phase. This allows for an evaluation of each engine’s capabilities in terms of graphical fidelity, performance, and integration with machine learning and procedural generation systems.
+
 3	Specific Requirements
 This section outlines all the software requirements for the Spaceborn game, providing the necessary details to design, implement, and test the system. These requirements cover the inputs, outputs, and all functions the system must perform to meet the expectations of users and ensure successful gameplay.
 
@@ -281,62 +284,109 @@ This section outlines all the software requirements for the Spaceborn game, prov
 This section describes the inputs and outputs for Spaceborn. It includes data formats, interaction methods, and system responses to external stimuli.
 
 3.1.1	Input and Output Overview:
+
 Name of Item: Player Input (e.g., Movement, Interaction)
+
 •	Purpose: To allow players to control their character and interact with the game world.
+
 •	Source of Input: Player actions through keyboard/mouse/controller.
+
 •	Valid Range: Movement range within the game map (0–1000 units).
+
 •	Timing: Input is processed in real-time during gameplay.
+
 •	Relationships to Other Inputs/Outputs: Player movement affects the AI behavior, resource collection, and environmental changes.
 
 Name of Item: AI Behavior Update (Mutants, Enemies)
+
 •	Purpose: To process AI decisions and update the behaviors of mutants and enemies based on player interactions.
+
 •	Source of Input: AI algorithms that analyze player position and actions.
+
 •	Output: Mutant movement, attacks, or strategy changes.
+
 •	Valid Range: Behavior can range from passive (avoidance) to aggressive (attack).
+
 •	Timing: AI behavior updates every 1-2 seconds, triggered by player interactions or environmental changes.
+
 •	Relationships to Other Inputs/Outputs: AI behavior is influenced by player actions and environmental conditions.
 
 Name of Item: Save Game Data
+
 •	Purpose: To allow players to save and load their game progress.
+
 •	Source of Input: Player action (Save command).
+
 •	Output: A saved game file, including player inventory, AI states, and resource levels.
+
 •	Valid Range: Save game data must include up to 3 game slots for multiple save states.
+
 •	Timing: Save operation happens when the player manually saves or at checkpoints.
+
 •	Relationships to Other Inputs/Outputs: Saves include data from the current game session, which may include all player interactions and progress.
 
 3.2	Functional Requirements
+
 3.2.1	Save Game Functionality
+
 •	Introduction/Purpose of Feature: This feature allows players to save their current progress in Spaceborn, including game state, inventory, and resource levels.
+
 •	Stimulus/Response Sequence:
+
 Stimulus: The player presses the "Save" button or triggers the save command from the menu.
+
 Response: The system stores the game state (including player progress, resources, and AI states) and provides a confirmation message, such as "Save Successful."
+
 •	Associated Functional Requirements:
 The system shall save the player’s progress, including inventory, resources, completed mini-games, and AI behaviors.
 The system shall provide multiple save slots for players to choose from and manage their progress.
+
 3.2.2	AI Behavior Updates
+
 •	Introduction/Purpose of Feature: This feature ensures the AI behavior of mutants and enemies is updated based on player interactions and events in the game.
+
 •	Stimulus/Response Sequence:
+
 Stimulus: Player actions such as movement, attacking, or interacting with certain game elements (e.g., triggering alarms).
+
 Response: The AI system updates the mutants' behaviors, such as attacking, avoiding, or preparing for a counteraction based on the player's actions.
+
 •	Associated Functional Requirements:
+
 The system shall update the AI behavior of mutants in real-time as the player interacts with the environment.
+
 The system shall track and adjust the mutant's AI state based on factors such as health, aggression level, and location.
 
 3.2.3	Resource Management
-•	Introduction/Purpose of Feature: This feature manages the collection and consumption of resources (e.g., food, oxygen, energy) within the colony and the spaceship.
+
+•	Introduction/Purpose of Feature: 
+
+This feature manages the collection and consumption of resources (e.g., food, oxygen, energy) within the colony and the spaceship.
+
 •	Stimulus/Response Sequence:
+
 Stimulus: The player interacts with the environment, collects, or uses resources.
 Response: The system updates the resource count and adjusts the colony’s status accordingly (e.g., when resources are low, the game may prompt the player for action).
+
 •	Associated Functional Requirements:
+
 The system shall track and update resource levels, including food, oxygen, and energy.
 The system shall alert the player when resources are running low or when certain thresholds are reached. requirements define the specific actions the system must perform in response to inputs and how it should process and generate outputs.
+
 3.2.4	Main Menu Use Case
+
 Brief Description:
+
 The use case diagram outlines a main menu that provides users with several options to engage with the system. The main menu includes the following features: starting a new game, loading a saved game, accessing settings, and exiting the application.
+
 Initial Step by Step Description:
+
 1. New Game:When the player clicks on the "New Game" option, a fresh gaming session begins.  
+
 2. Load Game: Upon selecting the "Load Game" option, a list of previously saved game sessions is displayed.  
+
 3. Settings: Choosing the "Settings" option brings up a configuration panel for adjusting various game parameters.  
+
 4. Exit: Selecting the "Exit" option ends the current session or closes the application.
 
 
@@ -346,24 +396,43 @@ Figure 1: Main Menu Use Case [1]
 
 
 3.2.5	Gameplay Use Case
+
 3.2.5.1	Brief Description: 
+
 Players utilize Resource Data to access essential information about critical resources like oxygen, energy, and food, guiding their strategic actions. Colonist Data provides details on the health, morale, and productivity of each colonist aboard the spaceship. Specialized Systems Data offers insights into the status of vital systems like oxygen generators, power grids, and food production units. The Timeline & Minimap help players track progress, locate areas of interest, and identify threats in the environment. The Stop-Start feature enables players to control the pace of gameplay, pausing during critical decision-making or real-life interruptions. In-Game Settings offer customization options similar to the main menu, allowing players to adjust graphics, sound, and controls.
+
 Interactive buttons such as Resource Management, Construction, and Defense provide targeted menus for managing resources, building systems, and organizing the spaceship’s defense mechanisms. The Abilities Button allows players to activate special abilities, such as boosting colonist morale or temporarily increasing resource production. The Selected Button Option serves as a confirmation interface, showing the player's choices for actions or upgrades before finalizing them.
+
 Additionally, players can engage in mini-games during specific events, such as repairing systems or countering hostile mutant attacks. Successful completion of these mini-games provides strategic advantages, such as temporarily enhanced defenses or bonus resources, helping players stay ahead of challenges.
+
 3.2.5.2	Initial Step-by-Step Description:
+
 Resource Data: Players can review Resource Data to monitor critical resources like oxygen, food, and energy. This allows them to allocate resources efficiently and address shortages.
+
 Colonist Data: Players navigate to the Colonist Data section to access specific information about each colonist's health, morale, and productivity. This helps prioritize medical care or allocate work tasks.
+
 Specialized Systems Data: Users examine Specialized Systems Data to assess the operational status of key spaceship systems, such as oxygen generators, energy grids, and food production units. Malfunctions or inefficiencies are highlighted for repair or upgrades.
+
 Timeline & Minimap: The Timeline & Minimap feature enables players to track in-game progress, identify threats, and explore new areas of the spaceship or nearby objects in space. It ensures players remain aware of the overall game context.
+
 Stop-Start: The Stop-Start functionality allows players to pause or resume gameplay, providing control over the pacing during critical moments, such as system malfunctions or combat scenarios.
+
 In-Game Settings: Accessing the In-Game Settings menu lets players adjust parameters like graphics, sound, and resolution. Save, load, and exit options are also available for flexibility during gameplay.
+
 Resource Management Button: Clicking on the Resource Management Button opens a menu displaying available resources and their usage. Player can reallocate resources to prioritize critical systems during shortages.
+
 Construction Button: Selecting the Construction Button shows a list of structures and systems available for building or upgrading. Information about resource costs and benefits is provided to guide strategic decisions.
+
 Defense Button: The Defense Button allows players to deploy or upgrade defensive systems, such as turrets, traps, or shields, to counter mutant threats. Strategies for covering vulnerable areas are emphasized.
+
 Button Option: The Selected Button Option interface previews all chosen actions, such as resource reallocation, construction plans, or defensive measures. Players can confirm or modify their decisions before finalizing.
+
 Mini-Games: During key events, such as system repairs or mutant attacks, players can engage in mini-games to gain advantages. For example: 
+
 •	Successfully completing a repair mini-game restores a critical system faster.
+
 •	Winning a combat mini-game temporarily boosts defenses or damages attacking mutants.
+
 •	Completing an exploration mini-game unlocks bonus resources or rare upgrades.
 
 ![image](https://github.com/user-attachments/assets/fd8002c9-a46c-44bb-a8e3-6a454a5a2bcb)
@@ -371,15 +440,23 @@ Mini-Games: During key events, such as system repairs or mutant attacks, players
 Figure 2: Gameplay Use Case [1]
 
 3.2.6	In-Game Settings Menu Use Case
+
 3.2.6.1	Brief Description
+
 The use case diagram describes a settings menu where player can adjust Music Volume, Resolution, and Display Mode. They also have options to Cancel changes, Save modifications, or Quit the Game, providing a straightforward and user-friendly interface for customizing their preferences within the system.
 
 3.2.6.2	Initial Step-by-Step Description
+
 Music Volume: Player can adjust the background music volume to their preference.
+
 Resolution Button: Player can modify the game’s resolution to fit their PC’s display capabilities.
+
 Display Mode: Player can toggle between fullscreen and windowed modes for the game.
+
 Cancel Button: This option allows players to discard any changes made during the session.
+
 Save Button: This option saves all adjustments made to the settings.
+
 Quit Game: Selecting this button takes the player back to the main menu, ending the current session. 
 
 ![image](https://github.com/user-attachments/assets/cde49bbf-af1f-4240-856f-bb7c9482e104)
@@ -390,21 +467,31 @@ Figure 3: In-Game Settings Menu Use Case [1]
 The system must handle errors gracefully, ensuring that any issues do not disrupt the player’s experience.
 
 •	The system shall display a meaningful error message if the save file is corrupted or if there is a failure in saving or loading game data.
+
 •	The system shall provide recovery options, such as retrying or returning to the main menu in case of save/load failure.
+
 •	The system shall ensure that AI behavior remains consistent and error-free even when unexpected player actions occur.
+
 3.4	Performance Requirements
 
 The Spaceborn game should meet the following performance criteria to ensure a smooth gameplay experience:
 
 The system shall load saved game data within 5 seconds.
+
 The system shall update AI behavior for all mutants/enemies in real-time with no noticeable lag or delay.
+
 The system shall handle up to 5 simultaneous AI agents (mutants) without affecting frame rates or gameplay performance.
 
 Smooth and latency-free simulation visuals are crucial for maintaining a high level of immersion, and achieving this depends on various aspects of the user's PC. The minimum requirements include:
+
 OS: Windows 7 or better
+
 Processor: Intel i5 3.1 Ghz Quad Core
+
 Memory: 2 GB RAM
+
 Graphics: Nvidia GTX 660 / Radeon HD 7800 or better
+
 Recommended Display Resolution: 1440x900
 
 3.5	Logical Database Requirements
@@ -412,32 +499,47 @@ Recommended Display Resolution: 1440x900
 The Spaceborn game will include a database to store key information required for gameplay, focusing on saved game data and AI behavior. The following logical database requirements apply:
 
 Types of Information Used by Various Functions:
+
 •	Save Game Data: Player progress, inventory, completed mini-games, and unlocked resources.
+
 •	AI Behavior Data: Information on mutant/alien types, their locations, and behavior patterns.
 
 Frequency of Use:
+
 •	Save Game Data: Accessed during save/load operations to store and retrieve player progress.
+
 •	AI Behavior Data: Accessed during gameplay to update and retrieve enemy locations and behavior decisions.
 
 Accessing Capabilities:
+
 •	Read: Used to load saved game data and AI behavior states.
+
 •	Write: Used to update player progress,and modify AI behavior patterns as the game progresses.
 
 Data Entities:
+
 •	Player (ID, Name, Progress)
+
 •	Mutants/Enemies (ID, Type, Location, Behavior)
 
 Relationships:
+
 •	Player ↔ Save Game: A player’s progress is saved and loaded between sessions.
+
 •	Mutants ↔ AI Behavior: Mutants have specific behaviors stored in the database based on game progress.
 
 Integrity Constraints:
+
 •	Data Integrity: Save game data must be accurate and consistent between sessions.
+
 •	AI Behavior Integrity: Mutant/alien behavior data must align with game progression and previous interactions.
 
 Data Retention Requirements:
+
 •	Saved Games: Retained between sessions, with each saved game lasting at least one year from the last gameplay session.
+
 •	AI Behavior Data: Retained throughout the session and adjusted based on player actions.
+
 3.6	Design constraints
 
 The following design constraints will be imposed on the Spaceborn project based on external standards, hardware limitations, and gameplay requirements:
