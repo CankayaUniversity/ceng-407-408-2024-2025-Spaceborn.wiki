@@ -1,14 +1,19 @@
-**# 1.Introduction**
-**## 1.1Purpose:**
+#  1.Introduction
+
+ ## 1.1Purpose:
+
 This document aims to provide a comprehensive overview of the "Spaceborn" project’s software design, ensuring clarity on the system's architecture, technical components, and data flow. It serves as a technical guide for developers, testers, and stakeholders to understand the design choices, implementation details, and integration points across the system.
-**## 1.2Definitions:**
+
+## 1.2Definitions:
+
 The Spaceborn project is a space-themed survival and colony management game where players manage resources, build systems, and protect their colony from external threats. The game incorporates procedural map generation, AI-driven characters, and dynamic events.
 The scope includes:
+
 •	Procedural Map and Event Generation
 •	AI for NPC Behavior and Combat Systems
 •	Resource and Colony Management
 •	Immersive Survival Gameplay with Strategic Elements.
-**## 1.3 Overview**
+## 1.3 Overview
 This document covers the following areas:
 •	System Architecture: Describes the software layers and component interactions.
 •	Data Management Strategies: Defines database design, data security, and backup policies.
@@ -786,133 +791,170 @@ Calibri;mso-bidi-theme-font:minor-latin;mso-ansi-language:TR'><o:p>&nbsp;</o:p><
 </body>
 
 </html>
-**# 2.  System Overview:**
-**## 2.1 System Objectives**
+
+***
+
+#  2.  System Overview:
+ ## 2.1 System Objectives
 The primary objectives of the Spaceborn system include:
-•	Creating an immersive colony-building and survival experience.
-•	Utilizing procedural generation to ensure replayability.
-•	Integrating AI-driven NPC behavior and events.
-•	Ensuring high performance across multiple platforms (PC, VR, consoles).
-**## 2.2 System Architecture**
+* •	Creating an immersive colony-building and survival experience.
+* •	Utilizing procedural generation to ensure replayability.
+* •	Integrating AI-driven NPC behavior and events.
+* •	Ensuring high performance across multiple platforms (PC, VR, consoles).
+***
+
+
+## 2.2 System Architecture
+
 Spaceborn follows a layered architecture, dividing functionality into the following layers:
-1.	Presentation Layer: User interface elements, HUD, and menu systems.
-2.	Application Layer: Game logic, resource management, combat systems, AI behavior.
-3.	Data Layer: Database interactions, game state storage, and inventory management.
-4.	Networking Layer (Future Scope): Multiplayer synchronization and communication.
-**# 3. Data Design**
-**## 3.1 Database Design**
+ 1.	Presentation Layer: User interface elements, HUD, and menu systems.
+ 2.	Application Layer: Game logic, resource management, combat systems, AI behavior.
+ 3.	Data Layer: Database interactions, game state storage, and inventory management.
+ 4.	Networking Layer (Future Scope): Multiplayer synchronization and communication.
+
+***
+
+ # 3. Data Design
+
+ ## 3.1 Database Design
+
 The game uses a relational database system to manage persistent and transient data.
+
 Key Tables:
-•	Users: Stores player profiles, credentials, achievements.
-•	Inventory: Tracks collected resources and crafted items.
-•	GameState: Records checkpoints, mission progress, and environmental states.
-•	NPCState: Manages NPC health, status, and behavior triggers.
-**## 3.2 Data Security**
-•	Authorization and Authentication: Only authorized persons can access player data.
-•	Backup: Automated cloud backups using Steam Cloud API.
-•	Access Control: RBAC (Role-Based Access Control) to limit unauthorized access.
-**## 3.3 Data Backup and Recovery**
-•	Incremental data backups reduce resource load.
-•	Disaster recovery protocols ensure minimal data loss in failures.
+* •	Users: Stores player profiles, credentials, achievements.
+* •	Inventory: Tracks collected resources and crafted items.
+* •	GameState: Records checkpoints, mission progress, and environmental states.
+* •	NPCState: Manages NPC health, status, and behavior triggers.
+
+ ## 3.2 Data Security
+* •	Authorization and Authentication: Only authorized persons can access player data.
+* •	Backup: Automated cloud backups using Steam Cloud API.
+* •	Access Control: RBAC (Role-Based Access Control) to limit unauthorized access.
+
+ ## 3.3 Data Backup and Recovery
+* •	Incremental data backups reduce resource load.
+* •	Disaster recovery protocols ensure minimal data loss in failures.
 
 ![image](https://github.com/user-attachments/assets/c1354370-0292-485f-8e06-2ea898306c89)
 
-**## •3.4  Activity Diagram**
+ ## •3.4  Activity Diagram
 ![image](https://github.com/user-attachments/assets/618b4616-2319-41a8-8321-5b43bc0f39be)
-**## •3.5 Sequence Diagram**
-**### 3.5.1 Login and Initialize Game**
+ ## •3.5 Sequence Diagram
+ ### 3.5.1 Login and Initialize Game
 ![image](https://github.com/user-attachments/assets/04dd8c62-0c90-43b0-9297-bef5765622dd)
-**### 3.5.2 Oxygen Management Puzzle**
+### 3.5.2 Oxygen Management Puzzle
 ![image](https://github.com/user-attachments/assets/51a7a1e5-75f3-4e73-9898-d329a7aa4f30)
-**### 3.5.3 Oxygen Management and Colony Status**
+### 3.5.3 Oxygen Management and Colony Status
 ![image](https://github.com/user-attachments/assets/0f376220-1909-40a8-9aaa-8954ef7c560e)
-**### 3.5.4 Food Management Wheel **
+### 3.5.4 Food Management Wheel 
 ![image](https://github.com/user-attachments/assets/28ec9d47-042f-4622-be46-bc906b1a5f72)
-**### 3.5.5 Temperature Management**
+###  3.5.5 Temperature Management
 ![image](https://github.com/user-attachments/assets/2825253f-d397-491e-9da7-c3d999422c52)
-**### 3.5.6 Embryo Health Check**
+###  3.5.6 Embryo Health Check
 ![image](https://github.com/user-attachments/assets/c4e9cae4-a289-4e1c-ba7a-2921a41cead0)
-**### 3.5.7 Start Game Sequence**
+### 3.5.7 Start Game Sequence
 ![image](https://github.com/user-attachments/assets/6366b38d-36f0-470c-9496-98961d54102b)
-**### 3.5.8 Mutant Attack Scenario**
+###  3.5.8 Mutant Attack Scenario
 ![image](https://github.com/user-attachments/assets/3252e624-1383-4566-8a06-97f23d71fcaf)
-**## 3.6 Diagrams Description**
+
+##  3.6 Diagrams Description
+
 Sequence diagrams show the time-sequential interactions between system components in different game mechanics of Spaceborn. These diagrams detail the data flow and interactions between the player, game interface, game logic, database, and other system components.
+
 Player Login and Game Initialization
-•	The Player starts by logging into the game via the login interface.
-•	The Game Interface communicates with the Database to verify player credentials.
-•	Upon successful verification, the Game Engine initializes the spaceship and colony systems.
-Objective: Ensure secure and seamless player access to the game.
+* •	The Player starts by logging into the game via the login interface.
+* •	The Game Interface communicates with the Database to verify player credentials.
+* •	Upon successful verification, the Game Engine initializes the spaceship and colony systems.
+* Objective: Ensure secure and seamless player access to the game.
+
 Simulation and Colony Management
-•	The player manages critical resources such as oxygen levels, food supplies, and temperature control.
-•	Every action (e.g., interacting with oxygen pipes or spinning the food management wheel) triggers the Game Logic for validation.
-•	Success: Resources are optimized, and the colony remains stable.
-•	Failure: The colony starts to degrade, leading to potential collapse.
- Objective: Enable players to maintain colony stability through strategic resource management.
+
+* •	The player manages critical resources such as oxygen levels, food supplies, and temperature control.
+* •	Every action (e.g., interacting with oxygen pipes or spinning the food management wheel) triggers the Game Logic for validation.
+* •	Success: Resources are optimized, and the colony remains stable.
+* •	Failure: The colony starts to degrade, leading to potential collapse.
+*  Objective: Enable players to maintain colony stability through strategic resource management.
+
 Dynamic Events and Emergency Management
-•	Random dynamic events (e.g., mutant attacks, temperature anomalies) disrupt the colony's stability.
-•	The player must respond quickly to these events (e.g., press a button, activate defense systems).
-•	Game Logic evaluates the player's response and determines success or failure.
-•	Success: The event is mitigated.
-•	Failure: The colony takes damage.
- Objective: Challenge players with unpredictable events requiring quick reflexes and decision-making.
+
+* •	Random dynamic events (e.g., mutant attacks, temperature anomalies) disrupt the colony's stability.
+* •	The player must respond quickly to these events (e.g., press a button, activate defense systems).
+* •	Game Logic evaluates the player's response and determines success or failure.
+* •	Success: The event is mitigated.
+* •	Failure: The colony takes damage.
+*  Objective: Challenge players with unpredictable events requiring quick reflexes and decision-making.
+
 Embryo Health and Colony Status
-•	The player periodically checks embryo health and makes critical decisions.
-•	The Game Logic evaluates the player's choices.
-•	Success: The colony's security increases.
-•	Failure: Poor decisions harm the colony’s stability.
- Objective: Encourage players to make thoughtful, long-term decisions that affect the colony’s survival.
+* •	The player periodically checks embryo health and makes critical decisions.
+* •	The Game Logic evaluates the player's choices.
+* •	Success: The colony's security increases.
+* •	Failure: Poor decisions harm the colony’s stability.
+*  Objective: Encourage players to make thoughtful, long-term decisions that affect the colony’s survival.
+
 Mutant Attacks and Defense Systems
-•	The player detects mutant attacks and activates the Defense System.
-•	The Defense System counteracts the attack based on player commands.
-•	Game Logic evaluates the effectiveness of the defense.
-•	Success: The colony survives the attack.
-•	Failure: The colony takes damage and weakens.
- Objective: Test the player’s ability to respond to threats and utilize defense mechanisms effectively.
+* •	The player detects mutant attacks and activates the Defense System.
+* •	The Defense System counteracts the attack based on player commands.
+* •	Game Logic evaluates the effectiveness of the defense.
+* •	Success: The colony survives the attack.
+* •	Failure: The colony takes damage and weakens.
+*  Objective: Test the player’s ability to respond to threats and utilize defense mechanisms effectively.
+
 Colony Status and Game Outcomes
-•	The Game Logic continuously evaluates the colony’s overall status based on the player's resource management, emergency responses, and strategic decisions.
-•	Victory: If the player successfully manages resources and survives dynamic events, they complete the map and win the game.
-•	Defeat: If the colony sustains too much damage, it collapses, and the game ends in failure.
- Objective: Reflect the cumulative impact of the player’s decisions throughout the game.
-**# 4. Interface Design**
+* •	The Game Logic continuously evaluates the colony’s overall status based on the player's resource management, emergency responses, and strategic decisions.
+* •	Victory: If the player successfully manages resources and survives dynamic events, they complete the map and win the game.
+* •	Defeat: If the colony sustains too much damage, it collapses, and the game ends in failure.
+*  Objective: Reflect the cumulative impact of the player’s decisions throughout the game.
+
+***
+
+
+ # 4. Interface Design
 This section describes the basic interfaces of Spaceborn and the purpose of each. The interfaces are designed to allow players to log in to the game, manage their colonies, and view important information.
-**## 4.1 Login Page**
-Description:
+
+***
+
+##  4.1 Login Page
+**Description:**
 This is the page where players perform their identity verification.
 Username and password are entered.
 Player progress, achievements and game preferences are loaded from the database.
-Key Features:
+**Key Features:**
 Username and password input boxes.
 "Log In" and "Forgot My Password" buttons.
 Game version and update notes information.
 Purpose: To provide players with safe and fast access to the game.
 
+***
 
-## **4.2 Simulation Start Page:**
- Description:
+
+## 4.2 Simulation Start Page:
+ **Description:**
 This is the page where the player makes the necessary settings to start the spaceship and colonies.
 Players can choose the game difficulty level and starting resources.
 Colony and spaceship systems are started here.
-Basic Features:
+**Basic Features:**
 Difficulty level selection (Easy, Medium, Hard).
 Editing starting resources (Oxygen, Food, Energy).
 "Start" button.
 Purpose: To prepare the player for the game by making strategic starting settings.
-**## 4.3 Simulation View Page**
- Description:
+
+***
+
+##  4.3 Simulation View Page
+** Description:**
 This is the page where the player makes the necessary settings to start the spaceship and colonies.
 Players can choose the game difficulty level and starting resources.
 Colony and spaceship systems are started here.
-Basic Features:
+**Basic Features:**
 Editing starting resources (Oxygen, Food, Energy).
 "Start" button.
-Purpose: To prepare the player for the game by making strategic starting settings.
-**## 4.4 Point Cloud View Page**
-Description:
+**Purpose:** To prepare the player for the game by making strategic starting settings.
+##  4.4 Point Cloud View Page
+**Description:**
 This is the page where the environmental data scanned by the spaceship's sensors is visualized for the players.
 The data obtained during exploration is shown here in the form of point clouds.
 The player can analyze threats or undiscovered resources on this page.
-Key Features:
+**Key Features:**
 3D Point Cloud Map.
 Zoom and Pan options.
 Threat and resource markers.
