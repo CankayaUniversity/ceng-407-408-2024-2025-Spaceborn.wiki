@@ -9,18 +9,18 @@ This document aims to provide a comprehensive overview of the "Spaceborn" projec
 The Spaceborn project is a space-themed survival and colony management game where players manage resources, build systems, and protect their colony from external threats. The game incorporates procedural map generation, AI-driven characters, and dynamic events.
 The scope includes:
 
-•	Procedural Map and Event Generation
-•	AI for NPC Behavior and Combat Systems
-•	Resource and Colony Management
-•	Immersive Survival Gameplay with Strategic Elements.
+* 	Procedural Map and Event Generation
+* 	AI for NPC Behavior and Combat Systems
+* 	Resource and Colony Management
+* 	Immersive Survival Gameplay with Strategic Elements.
 ## 1.3 Overview
 This document covers the following areas:
-•	System Architecture: Describes the software layers and component interactions.
-•	Data Management Strategies: Defines database design, data security, and backup policies.
-•	Hardware and Software Requirements: Details system prerequisites for optimal performance.
-•	System Interfaces: Describes how users and other systems interact with Spaceborn.
-•	Scalability and Performance Requirements: Ensures the system can grow and meet performance benchmarks.
-•	Security Protocols: Protects user data and maintains secure communication.
+* 	System Architecture: Describes the software layers and component interactions.
+* 	Data Management Strategies: Defines database design, data security, and backup policies.
+* 	Hardware and Software Requirements: Details system prerequisites for optimal performance.
+* 	System Interfaces: Describes how users and other systems interact with Spaceborn.
+* 	Scalability and Performance Requirements: Ensures the system can grow and meet performance benchmarks.
+* 	Security Protocols: Protects user data and maintains secure communication.
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -797,20 +797,20 @@ Calibri;mso-bidi-theme-font:minor-latin;mso-ansi-language:TR'><o:p>&nbsp;</o:p><
 #  2.  System Overview:
  ## 2.1 System Objectives
 The primary objectives of the Spaceborn system include:
-* •	Creating an immersive colony-building and survival experience.
-* •	Utilizing procedural generation to ensure replayability.
-* •	Integrating AI-driven NPC behavior and events.
-* •	Ensuring high performance across multiple platforms (PC, VR, consoles).
+* 	Creating an immersive colony-building and survival experience.
+* 	Utilizing procedural generation to ensure replayability.
+* 	Integrating AI-driven NPC behavior and events.
+* 	Ensuring high performance across multiple platforms (PC, VR, consoles).
 ***
 
 
 ## 2.2 System Architecture
 
 Spaceborn follows a layered architecture, dividing functionality into the following layers:
- 1.	Presentation Layer: User interface elements, HUD, and menu systems.
- 2.	Application Layer: Game logic, resource management, combat systems, AI behavior.
- 3.	Data Layer: Database interactions, game state storage, and inventory management.
- 4.	Networking Layer (Future Scope): Multiplayer synchronization and communication.
+1.  	Presentation Layer: User interface elements, HUD, and menu systems.
+1.  	Application Layer: Game logic, resource management, combat systems, AI behavior.
+1.  	Data Layer: Database interactions, game state storage, and inventory management.
+1.  	Networking Layer (Future Scope): Multiplayer synchronization and communication.
 
 ***
 
