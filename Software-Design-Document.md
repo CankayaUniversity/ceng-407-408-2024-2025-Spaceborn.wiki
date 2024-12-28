@@ -821,19 +821,19 @@ Spaceborn follows a layered architecture, dividing functionality into the follow
 The game uses a relational database system to manage persistent and transient data.
 
 Key Tables:
-* •	Users: Stores player profiles, credentials, achievements.
-* •	Inventory: Tracks collected resources and crafted items.
-* •	GameState: Records checkpoints, mission progress, and environmental states.
-* •	NPCState: Manages NPC health, status, and behavior triggers.
+* 	Users: Stores player profiles, credentials, achievements.
+* 	Inventory: Tracks collected resources and crafted items.
+* 	GameState: Records checkpoints, mission progress, and environmental states.
+* 	NPCState: Manages NPC health, status, and behavior triggers.
 
  ## 3.2 Data Security
-* •	Authorization and Authentication: Only authorized persons can access player data.
-* •	Backup: Automated cloud backups using Steam Cloud API.
-* •	Access Control: RBAC (Role-Based Access Control) to limit unauthorized access.
+* 	Authorization and Authentication: Only authorized persons can access player data.
+* 	Backup: Automated cloud backups using Steam Cloud API.
+* 	Access Control: RBAC (Role-Based Access Control) to limit unauthorized access.
 
  ## 3.3 Data Backup and Recovery
-* •	Incremental data backups reduce resource load.
-* •	Disaster recovery protocols ensure minimal data loss in failures.
+* 	Incremental data backups reduce resource load.
+* 	Disaster recovery protocols ensure minimal data loss in failures.
 
 ![image](https://github.com/user-attachments/assets/c1354370-0292-485f-8e06-2ea898306c89)
 
@@ -862,47 +862,47 @@ Key Tables:
 Sequence diagrams show the time-sequential interactions between system components in different game mechanics of Spaceborn. These diagrams detail the data flow and interactions between the player, game interface, game logic, database, and other system components.
 
 Player Login and Game Initialization
-* •	The Player starts by logging into the game via the login interface.
-* •	The Game Interface communicates with the Database to verify player credentials.
-* •	Upon successful verification, the Game Engine initializes the spaceship and colony systems.
+* 	The Player starts by logging into the game via the login interface.
+* 	The Game Interface communicates with the Database to verify player credentials.
+* 	Upon successful verification, the Game Engine initializes the spaceship and colony systems.
 * Objective: Ensure secure and seamless player access to the game.
 
 Simulation and Colony Management
 
-* •	The player manages critical resources such as oxygen levels, food supplies, and temperature control.
-* •	Every action (e.g., interacting with oxygen pipes or spinning the food management wheel) triggers the Game Logic for validation.
-* •	Success: Resources are optimized, and the colony remains stable.
-* •	Failure: The colony starts to degrade, leading to potential collapse.
+* 	The player manages critical resources such as oxygen levels, food supplies, and temperature control.
+* 	Every action (e.g., interacting with oxygen pipes or spinning the food management wheel) triggers the Game Logic for validation.
+* 	Success: Resources are optimized, and the colony remains stable.
+* 	Failure: The colony starts to degrade, leading to potential collapse.
 *  Objective: Enable players to maintain colony stability through strategic resource management.
 
 Dynamic Events and Emergency Management
 
-* •	Random dynamic events (e.g., mutant attacks, temperature anomalies) disrupt the colony's stability.
-* •	The player must respond quickly to these events (e.g., press a button, activate defense systems).
-* •	Game Logic evaluates the player's response and determines success or failure.
-* •	Success: The event is mitigated.
-* •	Failure: The colony takes damage.
+* 	Random dynamic events (e.g., mutant attacks, temperature anomalies) disrupt the colony's stability.
+* 	The player must respond quickly to these events (e.g., press a button, activate defense systems).
+* 	Game Logic evaluates the player's response and determines success or failure.
+* 	Success: The event is mitigated.
+* 	Failure: The colony takes damage.
 *  Objective: Challenge players with unpredictable events requiring quick reflexes and decision-making.
 
 Embryo Health and Colony Status
-* •	The player periodically checks embryo health and makes critical decisions.
-* •	The Game Logic evaluates the player's choices.
-* •	Success: The colony's security increases.
-* •	Failure: Poor decisions harm the colony’s stability.
+* 	The player periodically checks embryo health and makes critical decisions.
+* 	The Game Logic evaluates the player's choices.
+* 	Success: The colony's security increases.
+* 	Failure: Poor decisions harm the colony’s stability.
 *  Objective: Encourage players to make thoughtful, long-term decisions that affect the colony’s survival.
 
 Mutant Attacks and Defense Systems
-* •	The player detects mutant attacks and activates the Defense System.
-* •	The Defense System counteracts the attack based on player commands.
-* •	Game Logic evaluates the effectiveness of the defense.
-* •	Success: The colony survives the attack.
-* •	Failure: The colony takes damage and weakens.
+* 	The player detects mutant attacks and activates the Defense System.
+* 	The Defense System counteracts the attack based on player commands.
+* 	Game Logic evaluates the effectiveness of the defense.
+* 	Success: The colony survives the attack.
+* 	Failure: The colony takes damage and weakens.
 *  Objective: Test the player’s ability to respond to threats and utilize defense mechanisms effectively.
 
 Colony Status and Game Outcomes
-* •	The Game Logic continuously evaluates the colony’s overall status based on the player's resource management, emergency responses, and strategic decisions.
-* •	Victory: If the player successfully manages resources and survives dynamic events, they complete the map and win the game.
-* •	Defeat: If the colony sustains too much damage, it collapses, and the game ends in failure.
+* 	The Game Logic continuously evaluates the colony’s overall status based on the player's resource management, emergency responses, and strategic decisions.
+* 	Victory: If the player successfully manages resources and survives dynamic events, they complete the map and win the game.
+* 	Defeat: If the colony sustains too much damage, it collapses, and the game ends in failure.
 *  Objective: Reflect the cumulative impact of the player’s decisions throughout the game.
 
 ***
@@ -940,8 +940,9 @@ Purpose: To prepare the player for the game by making strategic starting setting
 
 ***
 
+
 ##  4.3 Simulation View Page
-** Description:**
+**Description:**
 This is the page where the player makes the necessary settings to start the spaceship and colonies.
 Players can choose the game difficulty level and starting resources.
 Colony and spaceship systems are started here.
@@ -949,6 +950,9 @@ Colony and spaceship systems are started here.
 Editing starting resources (Oxygen, Food, Energy).
 "Start" button.
 **Purpose:** To prepare the player for the game by making strategic starting settings.
+
+***
+
 ##  4.4 Point Cloud View Page
 **Description:**
 This is the page where the environmental data scanned by the spaceship's sensors is visualized for the players.
