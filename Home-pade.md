@@ -17,7 +17,6 @@ Immersive Gameplay: Detailed mechanics that keep players engaged for a long time
 
 ***
 ## Contents
-- [Literature Review Field Research](Literature-Review-Field-research)
 - [Project Website](Project-Website)
 - [Project Work Plan](Project-Work-Plan)
 - [Software Design Document](Software-Design-Document)
